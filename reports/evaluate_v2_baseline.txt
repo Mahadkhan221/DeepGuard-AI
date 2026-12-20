@@ -1,0 +1,53 @@
+Loading model...
+Model input shape: (None, 128, 128, 3)
+
+========== 1. LEAKAGE CHECK (V2 train/val vs V3 test) ==========
+V3 test videos: 900
+Exact same video file also in V2 train/val: 0
+Videos with parseable FF++ ids: 900; of those sharing an identity with V2 train/val: 0
+Leak-free V3 test videos (no shared file, no shared identity): 900
+
+========== 2. V3 TEST SET ==========
+
+--- V3 test - FRAME level ---
+Samples: 4484  (fake=3737, real=747)
+Plain accuracy:        40.90%   (always-guess-majority baseline: 83.34%)
+BALANCED accuracy:     57.53%
+AUC:                   0.6173
+Fake recall (caught):  32.59%
+Real recall (kept):    82.46%
+Confusion matrix [rows=true fake,real | cols=pred fake,real]:
+[[1218 2519]
+ [ 131  616]]
+
+--- V3 test - VIDEO level (mean of frame scores) ---
+Samples: 900  (fake=750, real=150)
+Plain accuracy:        40.22%   (always-guess-majority baseline: 83.33%)
+BALANCED accuracy:     58.80%
+AUC:                   0.6285
+Fake recall (caught):  30.93%
+Real recall (kept):    86.67%
+Confusion matrix [rows=true fake,real | cols=pred fake,real]:
+[[232 518]
+ [ 20 130]]
+
+--- V3 test: fake videos caught per manipulation type ---
+Deepfakes            110/150  (73.3%)
+Face2Face            44/150  (29.3%)
+FaceShifter          25/150  (16.7%)
+FaceSwap             21/150  (14.0%)
+NeuralTextures       32/150  (21.3%)
+
+========== 3. UNSEEN TEST (datasets/unseen_test) ==========
+Sample image sizes (width, height): [(128, 128), (128, 128), (128, 128), (128, 128), (128, 128), (128, 128), (128, 128), (128, 128), (128, 128), (128, 128)]
+
+--- unseen_test - IMAGE level ---
+Samples: 161  (fake=81, real=80)
+Plain accuracy:        77.64%   (always-guess-majority baseline: 50.31%)
+BALANCED accuracy:     77.60%
+AUC:                   0.8507
+Fake recall (caught):  83.95%
+Real recall (kept):    71.25%
+Confusion matrix [rows=true fake,real | cols=pred fake,real]:
+[[68 13]
+ [23 57]]

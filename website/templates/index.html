@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DeepGuard AI v3 | Multi-Class Forensic Intelligence</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="app-shell">
+
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-symbol">D</div>
+            <div>
+                <strong>DEEPGUARD<span> AI</span></strong>
+                <small>FORENSIC INTELLIGENCE</small>
+            </div>
+        </div>
+
+        <div class="nav-label">WORKSPACE</div>
+        <a class="nav-link active" href="#dashboard">◈ &nbsp; Overview</a>
+        <a class="nav-link" href="#scanner">◎ &nbsp; Media Scanner</a>
+        <a class="nav-link" href="#pipeline">⌘ &nbsp; AI Technology</a>
+        <a class="nav-link" href="#report">▤ &nbsp; Analysis Report</a>
+
+        <div class="sidebar-bottom">
+            <div class="system-card">
+                <span class="system-light"></span>
+                <strong>PyTorch Forensics v3</strong>
+                <small>REAL · DEEPFAKE · AI_EDITED · UNCERTAIN</small>
+            </div>
+            <small class="version">DEEPGUARD AI · VERSION 3.0</small>
+        </div>
+    </aside>
+
+    <main class="main-content" id="dashboard">
+
+        <header class="topbar">
+            <div>
+                <div class="breadcrumb">WORKSPACE / OVERVIEW</div>
+                <h2>Intelligence Center</h2>
+            </div>
+            <div class="topbar-right">
+                <span class="environment">● PYTORCH MULTI-CLASS ENGINE</span>
+                <div class="user-avatar">DG</div>
+            </div>
+        </header>
+
+        <section class="welcome">
+            <div class="hero-content">
+                <div class="eyebrow">◈ NEXT-GENERATION AI FORENSICS</div>
+                <h1>See Beyond the <span>Surface.</span></h1>
+                <p>
+                    Multi-class image forensics combining CLIP, DINOv2, dual face + full-image
+                    scanning, Error Level Analysis, FFT frequency spectra, and noise residuals.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#scanner" class="main-button">
+                        Start Investigation ↗
+                    </a>
+                    <span class="hero-status">
+                        <i></i> 4-STATE CALIBRATED ENGINE
+                    </span>
+                </div>
+
+                <div class="hero-features">
+                    <span>01 / REAL vs DEEPFAKE</span>
+                    <span>02 / AI-EDITED &amp; GENERATED</span>
+                    <span>03 / UNCERTAIN GUARD</span>
+                </div>
+            </div>
+
+            <div class="hero-graphic">
+                <div class="face-scanner">
+                    <div class="scanner-ring ring-one"></div>
+                    <div class="scanner-ring ring-two"></div>
+
+                    <div class="face-visual">
+                        <svg viewBox="0 0 300 360" class="face-svg">
+                            <path d="M150 24 C75 24 48 91 55 178 C60 267 103 329 150 340 C197 329 240 267 245 178 C252 91 225 24 150 24Z"
+                                fill="rgba(197,243,106,0.035)"
+                                stroke="#c5f36a" stroke-width="1.5"/>
+                            <path d="M91 137 Q119 112 143 137 M157 137 Q181 112 209 137"
+                                fill="none" stroke="#c5f36a" stroke-width="2"/>
+                            <ellipse cx="116" cy="151" rx="17" ry="8"
+                                fill="none" stroke="#a78bfa" stroke-width="2"/>
+                            <ellipse cx="184" cy="151" rx="17" ry="8"
+                                fill="none" stroke="#a78bfa" stroke-width="2"/>
+                            <path d="M150 151 L139 214 L160 220"
+                                fill="none" stroke="#c5f36a" stroke-width="1.5"/>
+                            <path d="M119 264 Q150 280 181 264"
+                                fill="none" stroke="#ff855e" stroke-width="2"/>
+                            <path d="M82 100 Q150 65 218 100 M80 230 Q150 310 220 230"
+                                fill="none" stroke="#a78bfa" stroke-width="1"
+                                stroke-dasharray="4 5"/>
+                            <g fill="#c5f36a">
+                                <circle cx="116" cy="151" r="3"/>
+                                <circle cx="184" cy="151" r="3"/>
+                                <circle cx="150" cy="214" r="3"/>
+                                <circle cx="119" cy="264" r="3"/>
+                                <circle cx="181" cy="264" r="3"/>
+                                <circle cx="150" cy="340" r="3"/>
+                            </g>
+                        </svg>
+
+                        <div class="face-scan-line"></div>
+                        <div class="face-corner corner-tl"></div>
+                        <div class="face-corner corner-tr"></div>
+                        <div class="face-corner corner-bl"></div>
+                        <div class="face-corner corner-br"></div>
+                    </div>
+
+                    <div class="scan-tag tag-top">
+                        DUAL VIEW SCAN <span>ACTIVE</span>
+                    </div>
+                    <div class="scan-tag tag-bottom">CLIP + DINOv2 + ELA</div>
+                </div>
+
+                <div class="floating-data data-left">
+                    <small>FACE DETECTOR</small>
+                    <strong>DNN SSD + FALLBACK</strong>
+                </div>
+                <div class="floating-data data-right">
+                    <small>CLASSES</small>
+                    <strong>REAL · DF · AI · ?</strong>
+                </div>
+            </div>
+        </section>
+
+        <section class="metrics">
+            <div class="metric-card">
+                <span class="metric-icon">◈</span>
+                <small>DETECTION TARGETS</small>
+                <h3>3 CLASSES <span>+ ?</span></h3>
+                <p>REAL · DEEPFAKE · AI_EDITED · UNCERTAIN</p>
+            </div>
+            <div class="metric-card">
+                <span class="metric-icon">⌁</span>
+                <small>VISUAL ENGINE</small>
+                <h3>CLIP + DINO</h3>
+                <p>Dual face + full-image gated fusion</p>
+            </div>
+            <div class="metric-card">
+                <span class="metric-icon">◎</span>
+                <small>FORENSIC SIGNALS</small>
+                <h3>ELA · FFT · SRM</h3>
+                <p>Visual heatmaps &amp; calibrated uncertainty</p>
+            </div>
+        </section>
+
+        <section class="scanner-section" id="scanner">
+            <div class="section-title">
+                <div>
+                    <div class="eyebrow">01 / MEDIA INVESTIGATION</div>
+                    <h2>Analyze Your Image</h2>
+                    <p>Works on both portrait faces and full scenes — no face detection failure.</p>
+                </div>
+                <span class="private-label">◈ LOCAL WORKSPACE</span>
+            </div>
+
+            <div class="scanner-layout">
+                <div class="upload-card">
+                    <div class="media-tabs">
+                        <button class="media-tab active" id="imageTab" type="button">▧ &nbsp; Image</button>
+                        <button class="media-tab" id="videoTab" type="button">▷ &nbsp; Video (Future)</button>
+                    </div>
+
+                    <div class="drop-zone" id="dropZone">
+                        <div class="upload-symbol">↑</div>
+                        <h3>Drop your image here</h3>
+                        <p>Or browse files from your device</p>
+                        <input type="file" id="mediaFile" accept="image/*">
+                        <label for="mediaFile" class="browse-button">Browse Image</label>
+                        <small id="fileName">IMAGE: JPG, JPEG, PNG, WEBP</small>
+                    </div>
+
+                    <div class="preview-area" id="previewArea">
+                        <div id="previewContent"></div>
+                        <button id="removeFile" type="button">Remove file ×</button>
+                    </div>
+                </div>
+
+                <div class="investigation-card">
+                    <div class="eyebrow">INVESTIGATION SETTINGS</div>
+                    <h3>Analysis Configuration</h3>
+
+                    <div class="setting-row">
+                        <span>DNN face + full-image fallback</span>
+                        <span class="setting-state ready">ACTIVE</span>
+                    </div>
+                    <div class="setting-row">
+                        <span>FF++ deepfake classification (5 methods)</span>
+                        <span class="setting-state ready">ACTIVE</span>
+                    </div>
+                    <div class="setting-row">
+                        <span>AI-edited &amp; AI-generated detection</span>
+                        <span class="setting-state ready">ACTIVE</span>
+                    </div>
+                    <div class="setting-row">
+                        <span>Calibrated UNCERTAIN guard</span>
+                        <span class="setting-state ready">ACTIVE</span>
+                    </div>
+                    <div class="setting-row">
+                        <span>Video temporal &amp; rPPG signals</span>
+                        <span class="setting-state pending">PLANNED</span>
+                    </div>
+
+                    <div class="notice">
+                        <strong>Evidence-aware screening</strong>
+                        <p>Results are calibrated decision-support predictions, not definitive proof of authenticity.</p>
+                    </div>
+
+                    <button class="main-button analyze-button" id="analyzeButton" type="button">
+                        Start AI Analysis ↗
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="pipeline-section" id="pipeline">
+            <div class="section-title">
+                <div>
+                    <div class="eyebrow">02 / UNDER THE HOOD</div>
+                    <h2>Multimodal Image Forensics</h2>
+                    <p>Complementary vision representations and classical signal forensics fused via gated attention.</p>
+                </div>
+            </div>
+
+            <div class="pipeline-grid">
+                <div class="pipeline-card">
+                    <div class="pipeline-number">01</div>
+                    <div class="pipeline-icon">◈</div>
+                    <h3>Dual-View Framing</h3>
+                    <p>OpenCV DNN SSD locates faces with context padding; falls back seamlessly to full-image analysis.</p>
+                    <span class="pipeline-status">● IMPLEMENTED</span>
+                </div>
+                <div class="pipeline-card">
+                    <div class="pipeline-number">02</div>
+                    <div class="pipeline-icon">⌘</div>
+                    <h3>CLIP + DINOv2 Fusion</h3>
+                    <p>Combines semantic and fine-grained texture embeddings across face, full frame, and their contrast.</p>
+                    <span class="pipeline-status">● IMPLEMENTED</span>
+                </div>
+                <div class="pipeline-card">
+                    <div class="pipeline-number">03</div>
+                    <div class="pipeline-icon">◉</div>
+                    <h3>Signal Forensics</h3>
+                    <p>Extracts ELA compression residuals, 2D FFT spectral slopes, SRM high-pass noise, and sharpness.</p>
+                    <span class="pipeline-status">● IMPLEMENTED</span>
+                </div>
+                <div class="pipeline-card">
+                    <div class="pipeline-number">04</div>
+                    <div class="pipeline-icon">⟡</div>
+                    <h3>Calibrated Uncertainty</h3>
+                    <p>Temperature-scaled probabilities and margin checks return UNCERTAIN when evidence conflicts.</p>
+                    <span class="pipeline-status">● IMPLEMENTED</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="report-section" id="report">
+            <div class="report-placeholder" id="reportContainer">
+                <div class="report-icon">▤</div>
+                <div>
+                    <div class="eyebrow">03 / FORENSIC OUTPUT</div>
+                    <h2>Investigation Report</h2>
+                    <p>Your 3-class probabilities, uncertainty assessment, forensic metrics, and visual evidence heatmaps will appear here.</p>
+                </div>
+                <span class="report-status">AWAITING ANALYSIS</span>
+            </div>
+        </section>
+
+        <footer>
+            <strong>DEEPGUARD AI v3</strong>
+            <span>Multi-Class Image Forensics (PyTorch) · Academic Research Prototype</span>
+        </footer>
+
+    </main>
+</div>
+
+<script>
+const mediaFile = document.getElementById("mediaFile");
+const fileName = document.getElementById("fileName");
+const imageTab = document.getElementById("imageTab");
+const videoTab = document.getElementById("videoTab");
+const previewArea = document.getElementById("previewArea");
+const previewContent = document.getElementById("previewContent");
+const removeFile = document.getElementById("removeFile");
+const dropZone = document.getElementById("dropZone");
+const analyzeButton = document.getElementById("analyzeButton");
+const reportContainer = document.getElementById("reportContainer");
+
+let selectedType = "image";
+
+const VERDICT_COLORS = {
+    REAL: "#c5f36a",
+    DEEPFAKE: "#ff6b57",
+    AI_EDITED: "#a78bfa",
+    UNCERTAIN: "#fbbf24"
+};
+
+function escapeHtml(str) {
+    return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+}
+
+function setMediaType(type) {
+    selectedType = type;
+    imageTab.classList.toggle("active", type === "image");
+    videoTab.classList.toggle("active", type === "video");
+    mediaFile.accept = type === "image" ? "image/*" : "video/*";
+    mediaFile.value = "";
+    fileName.textContent = type === "image"
+        ? "IMAGE: JPG, JPEG, PNG, WEBP"
+        : "VIDEO ANALYSIS PLANNED FOR NEXT PHASE";
+    previewArea.style.display = "none";
+    previewContent.innerHTML = "";
+}
+
+imageTab.addEventListener("click", () => setMediaType("image"));
+videoTab.addEventListener("click", () => setMediaType("video"));
+
+function showPreview(file) {
+    if (!file) return;
+    if (selectedType === "image" && !file.type.startsWith("image/")) {
+        alert("Please select an image file.");
+        return;
+    }
+    if (selectedType === "video") {
+        alert("Video analysis is planned for the next phase. Please select an image.");
+        return;
+    }
+
+    const dataTransfer = new DataTransfer();
+    dataTransfer.items.add(file);
+    mediaFile.files = dataTransfer.files;
+
+    fileName.textContent = file.name;
+    previewContent.innerHTML = "";
+    const url = URL.createObjectURL(file);
+    const img = document.createElement("img");
+    img.src = url;
+    img.alt = "Uploaded image preview";
+    previewContent.appendChild(img);
+    previewArea.style.display = "block";
+}
+
+mediaFile.addEventListener("change", () => showPreview(mediaFile.files[0]));
+
+removeFile.addEventListener("click", () => {
+    mediaFile.value = "";
+    previewContent.innerHTML = "";
+    previewArea.style.display = "none";
+    fileName.textContent = "IMAGE: JPG, JPEG, PNG, WEBP";
+});
+
+dropZone.addEventListener("dragover", (e) => {
+    e.preventDefault();
+    dropZone.classList.add("dragging");
+});
+dropZone.addEventListener("dragleave", () => dropZone.classList.remove("dragging"));
+dropZone.addEventListener("drop", (e) => {
+    e.preventDefault();
+    dropZone.classList.remove("dragging");
+    showPreview(e.dataTransfer.files[0]);
+});
+
+analyzeButton.addEventListener("click", async () => {
+    const file = mediaFile.files[0];
+    if (!file) {
+        alert("Please upload an image first.");
+        return;
+    }
+    if (selectedType !== "image") {
+        alert("Video analysis is not enabled in this image-forensics build. Please select an image.");
+        return;
+    }
+
+    const formData = new FormData();
+    formData.append("media", file);
+
+    analyzeButton.disabled = true;
+    analyzeButton.textContent = "Running Forensic Scan...";
+
+    try {
+        const response = await fetch("/analyze", { method: "POST", body: formData });
+        const result = await response.json();
+        if (!response.ok) {
+            throw new Error(result.error || "Analysis failed");
+        }
+
+        const verdict = result.result || "UNCERTAIN";
+        const accent = VERDICT_COLORS[verdict] || "#fbbf24";
+        const modeLabel = result.has_face
+            ? `Dual Face + Full-Image (${result.faces_detected} face${result.faces_detected === 1 ? "" : "s"})`
+            : "Full-Image Fallback (no face required)";
+
+        const uncertainBanner = result.is_uncertain ? `
+            <div class="uncertain-banner">
+                <strong>⚠ UNCERTAIN PREDICTION</strong>
+                <span>${escapeHtml(result.uncertainty_reason || "Evidence strength below calibrated threshold.")} Closest raw class: <b>${escapeHtml(result.raw_prediction)}</b> (${result.confidence}%).</span>
+            </div>
+        ` : "";
+
+        const evidenceItems = (result.evidence_summary || [])
+            .map((line) => `<li>${escapeHtml(line)}</li>`)
+            .join("");
+
+        const m = result.forensic_metrics || {};
+        const mw = result.modality_weights || { clip: 0, dinov2: 0, forensic: 0 };
+        const vis = result.visual_evidence || {};
+        const sub = result.subcategory_hint || { label: "—", score: 0 };
+
+        reportContainer.innerHTML = `
+            <div class="forensic-report">
+                <div class="report-header-row">
+                    <div>
+                        <div class="eyebrow">03 / FORENSIC OUTPUT</div>
+                        <h2>AI Analysis Report — ${escapeHtml(result.filename || "")}</h2>
+                    </div>
+                    <span class="engine-badge">${escapeHtml(result.model_version || "DeepGuard v3")} · ${result.inference_ms || 0} ms</span>
+                </div>
+
+                ${uncertainBanner}
+
+                <div class="report-grid">
+                    <div class="report-card result-card" style="border-color:${accent}55;">
+                        <span class="card-label">DETECTION VERDICT</span>
+                        <h1 style="color:${accent}">${escapeHtml(verdict)}</h1>
+                        <span class="result-description">
+                            ${result.is_uncertain
+                                ? `Flagged for human review (raw: ${escapeHtml(result.raw_prediction)})`
+                                : `Likely profile: <strong>${escapeHtml(sub.label)}</strong>`}
+                        </span>
+                        <div class="face-status" style="color:${accent}; background:${accent}18;">
+                            ${escapeHtml(modeLabel.toUpperCase())}
+                        </div>
+                    </div>
+
+                    <div class="report-card">
+                        <span class="card-label">CALIBRATED PROBABILITIES</span>
+                        <div class="card-value">${result.confidence}% <small class="sub-conf">margin ${result.margin || 0}%</small></div>
+
+                        <div class="probability-row">
+                            <span>REAL</span>
+                            <strong>${result.real_probability}%</strong>
+                        </div>
+                        <div class="probability-track">
+                            <div style="width:${result.real_probability}%; height:100%; background:#c5f36a; border-radius:20px;"></div>
+                        </div>
+
+                        <div class="probability-row">
+                            <span>DEEPFAKE (FF++)</span>
+                            <strong>${result.deepfake_probability}%</strong>
+                        </div>
+                        <div class="probability-track">
+                            <div style="width:${result.deepfake_probability}%; height:100%; background:#ff6b57; border-radius:20px;"></div>
+                        </div>
+
+                        <div class="probability-row">
+                            <span>AI_EDITED / GENERATED</span>
+                            <strong>${result.ai_edited_probability}%</strong>
+                        </div>
+                        <div class="probability-track">
+                            <div style="width:${result.ai_edited_probability}%; height:100%; background:#a78bfa; border-radius:20px;"></div>
+                        </div>
+                    </div>
+
+                    <div class="report-card">
+                        <span class="card-label">FORENSIC SIGNALS &amp; GATING</span>
+                        <div class="metrics-mini-grid">
+                            <div><small>ELA Mean (Q90)</small><strong>${m.ela_mean_q90 ?? "—"}</strong></div>
+                            <div><small>ELA Face/BG</small><strong>${m.ela_face_bg_ratio ?? "—"}</strong></div>
+                            <div><small>Noise Level</small><strong>${m.noise_level ?? "—"}</strong></div>
+                            <div><small>Noise Face/BG</small><strong>${m.noise_face_bg_ratio ?? "—"}</strong></div>
+                            <div><small>FFT High/Low</small><strong>${m.fft_high_low_ratio ?? "—"}</strong></div>
+                            <div><small>Sharpness</small><strong>${m.sharpness_score ?? "—"}</strong></div>
+                        </div>
+                        <div class="modality-strip">
+                            <span>CLIP ${(mw.clip * 100).toFixed(0)}%</span>
+                            <span>DINOv2 ${(mw.dinov2 * 100).toFixed(0)}%</span>
+                            <span>FORENSIC ${(mw.forensic * 100).toFixed(0)}%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="evidence-panel">
+                    <span class="card-label">VISUAL FORENSIC EVIDENCE</span>
+                    <div class="evidence-grid">
+                        <figure class="evidence-item">
+                            <img src="${vis.annotated_image || ""}" alt="Annotated ROI scan">
+                            <figcaption>Annotated Scan ROI (${result.detector || "none"})</figcaption>
+                        </figure>
+                        <figure class="evidence-item">
+                            <img src="${vis.ela_heatmap || ""}" alt="Error Level Analysis heatmap">
+                            <figcaption>Error Level Analysis (JPEG Q90 Residual)</figcaption>
+                        </figure>
+                        <figure class="evidence-item">
+                            <img src="${vis.noise_map || ""}" alt="High-pass noise residual map">
+                            <figcaption>High-Pass Noise Residual Map (SRM)</figcaption>
+                        </figure>
+                    </div>
+                </div>
+
+                <div class="evidence-notes">
+                    <span class="card-label">FORENSIC REASONING SUMMARY</span>
+                    <ul>${evidenceItems}</ul>
+                </div>
+
+                <p class="report-disclaimer">
+                    Calibrated AI screening result for decision support only — not definitive proof of authenticity or manipulation.
+                </p>
+            </div>
+        `;
+
+        document.getElementById("report").scrollIntoView({ behavior: "smooth" });
+    } catch (error) {
+        alert("Error: " + error.message);
+    } finally {
+        analyzeButton.disabled = false;
+        analyzeButton.textContent = "Start AI Analysis ↗";
+    }
+});
+</script>
+
+</body>
+</html>

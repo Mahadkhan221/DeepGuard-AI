@@ -1,0 +1,51 @@
+=============================================================
+   DEEPGUARD AI v3 (COLAB GPU) - HELD-OUT TEST REPORT        
+=============================================================
+Backbones        : google/siglip-base-patch16-224 + facebook/dinov2-base (last 4 blocks fine-tuned)
+Calibration      : T=1.126 | UNCERTAIN: p1<0.550 or (p1-p2)<0.140
+Test samples     : 2714 (REAL=1000, DEEPFAKE=750, AI_EDITED=964)
+
+Overall Accuracy  : 88.21%
+Balanced Accuracy : 87.93%
+Macro F1          : 0.8776
+Weighted F1       : 0.8822
+Macro ROC-AUC     : 0.9730  {'REAL': 0.9574, 'DEEPFAKE': 0.9627, 'AI_EDITED': 0.9989}
+
+Confusion Matrix [REAL, DEEPFAKE, AI_EDITED]:
+[[820 164  16]
+ [125 625   0]
+ [ 15   0 949]]
+
+              precision    recall  f1-score   support
+
+        REAL     0.8542    0.8200    0.8367      1000
+    DEEPFAKE     0.7921    0.8333    0.8122       750
+   AI_EDITED     0.9834    0.9844    0.9839       964
+
+    accuracy                         0.8821      2714
+   macro avg     0.8766    0.8793    0.8776      2714
+weighted avg     0.8829    0.8821    0.8822      2714
+
+--- PER-CATEGORY RECALL ---
+  real_ffpp        (REAL    ):  286/450  =  63.56% | uncert=  7.1% | preds=[286, 164, 0]
+  real_photo       (REAL    ):  534/550  =  97.09% | uncert=  0.4% | preds=[534, 0, 16]
+  Deepfakes        (DEEPFAKE):  145/150  =  96.67% | uncert=  2.7% | preds=[5, 145, 0]
+  Face2Face        (DEEPFAKE):  135/150  =  90.00% | uncert=  1.3% | preds=[15, 135, 0]
+  FaceShifter      (DEEPFAKE):  121/150  =  80.67% | uncert= 10.0% | preds=[29, 121, 0]
+  FaceSwap         (DEEPFAKE):  130/150  =  86.67% | uncert=  3.3% | preds=[20, 130, 0]
+  NeuralTextures   (DEEPFAKE):   94/150  =  62.67% | uncert=  8.7% | preds=[56, 94, 0]
+  ai_edited        (AI_EDITED):  350/350  = 100.00% | uncert=  0.0% | preds=[0, 0, 350]
+  ai_generated     (AI_EDITED):  599/614  =  97.56% | uncert=  0.3% | preds=[15, 0, 599]
+--- PER-SOURCE RECALL (INCLUDING MODERN GENERATORS) ---
+  ffhq_real       :  149/150  =  99.33% | uncert=  0.7%
+  ffpp_c23        :  911/1200 =  75.92% | uncert=  5.9%
+  flux_dev        :   38/39   =  97.44% | uncert=  0.0%
+  flux_persona    :  225/225  = 100.00% | uncert=  0.0%
+  hemg_aiart      :  475/500  =  95.00% | uncert=  0.4%
+  magicbrush      :  596/600  =  99.33% | uncert=  0.2%
+
+Test ECE         : 0.0346 -> 0.0298
+UNCERTAIN rate   : 2.76% (75/2714)
+Confident acc    : 89.43% (bal=89.08%)
+Uncertain err    : 54.67%
+Modality weights : [Vision-A, DINOv2, Forensic] = [0.6134, 0.1057, 0.2809]

@@ -1,0 +1,222 @@
+{
+  "overall_accuracy": 0.8821,
+  "balanced_accuracy": 0.8793,
+  "macro_f1": 0.8776,
+  "weighted_f1": 0.8822,
+  "macro_roc_auc": 0.973,
+  "per_class_roc_auc": {
+    "REAL": 0.9574,
+    "DEEPFAKE": 0.9627,
+    "AI_EDITED": 0.9989
+  },
+  "confusion_matrix": [
+    [
+      820,
+      164,
+      16
+    ],
+    [
+      125,
+      625,
+      0
+    ],
+    [
+      15,
+      0,
+      949
+    ]
+  ],
+  "classification_report": {
+    "REAL": {
+      "precision": 0.8541666666666666,
+      "recall": 0.82,
+      "f1-score": 0.8367346938775511,
+      "support": 1000.0
+    },
+    "DEEPFAKE": {
+      "precision": 0.7921419518377694,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.8122157244964262,
+      "support": 750.0
+    },
+    "AI_EDITED": {
+      "precision": 0.983419689119171,
+      "recall": 0.9844398340248963,
+      "f1-score": 0.9839294971487818,
+      "support": 964.0
+    },
+    "accuracy": 0.8820928518791452,
+    "macro avg": {
+      "precision": 0.8765761025412023,
+      "recall": 0.8792577224527433,
+      "f1-score": 0.8776266385075863,
+      "support": 2714.0
+    },
+    "weighted avg": {
+      "precision": 0.8829365183698874,
+      "recall": 0.8820928518791452,
+      "f1-score": 0.8822419021743906,
+      "support": 2714.0
+    }
+  },
+  "per_category": {
+    "real_ffpp": {
+      "true_class": "REAL",
+      "count": 450,
+      "caught": 286,
+      "recall": 0.6356,
+      "uncertain_rate": 0.0711,
+      "pred_counts_REAL_DF_AI": [
+        286,
+        164,
+        0
+      ]
+    },
+    "real_photo": {
+      "true_class": "REAL",
+      "count": 550,
+      "caught": 534,
+      "recall": 0.9709,
+      "uncertain_rate": 0.0036,
+      "pred_counts_REAL_DF_AI": [
+        534,
+        0,
+        16
+      ]
+    },
+    "Deepfakes": {
+      "true_class": "DEEPFAKE",
+      "count": 150,
+      "caught": 145,
+      "recall": 0.9667,
+      "uncertain_rate": 0.0267,
+      "pred_counts_REAL_DF_AI": [
+        5,
+        145,
+        0
+      ]
+    },
+    "Face2Face": {
+      "true_class": "DEEPFAKE",
+      "count": 150,
+      "caught": 135,
+      "recall": 0.9,
+      "uncertain_rate": 0.0133,
+      "pred_counts_REAL_DF_AI": [
+        15,
+        135,
+        0
+      ]
+    },
+    "FaceShifter": {
+      "true_class": "DEEPFAKE",
+      "count": 150,
+      "caught": 121,
+      "recall": 0.8067,
+      "uncertain_rate": 0.1,
+      "pred_counts_REAL_DF_AI": [
+        29,
+        121,
+        0
+      ]
+    },
+    "FaceSwap": {
+      "true_class": "DEEPFAKE",
+      "count": 150,
+      "caught": 130,
+      "recall": 0.8667,
+      "uncertain_rate": 0.0333,
+      "pred_counts_REAL_DF_AI": [
+        20,
+        130,
+        0
+      ]
+    },
+    "NeuralTextures": {
+      "true_class": "DEEPFAKE",
+      "count": 150,
+      "caught": 94,
+      "recall": 0.6267,
+      "uncertain_rate": 0.0867,
+      "pred_counts_REAL_DF_AI": [
+        56,
+        94,
+        0
+      ]
+    },
+    "ai_edited": {
+      "true_class": "AI_EDITED",
+      "count": 350,
+      "caught": 350,
+      "recall": 1.0,
+      "uncertain_rate": 0.0,
+      "pred_counts_REAL_DF_AI": [
+        0,
+        0,
+        350
+      ]
+    },
+    "ai_generated": {
+      "true_class": "AI_EDITED",
+      "count": 614,
+      "caught": 599,
+      "recall": 0.9756,
+      "uncertain_rate": 0.0033,
+      "pred_counts_REAL_DF_AI": [
+        15,
+        0,
+        599
+      ]
+    }
+  },
+  "per_source": {
+    "ffhq_real": {
+      "count": 150,
+      "recall": 0.9933,
+      "uncertain_rate": 0.0067
+    },
+    "ffpp_c23": {
+      "count": 1200,
+      "recall": 0.7592,
+      "uncertain_rate": 0.0592
+    },
+    "flux_dev": {
+      "count": 39,
+      "recall": 0.9744,
+      "uncertain_rate": 0.0
+    },
+    "flux_persona": {
+      "count": 225,
+      "recall": 1.0,
+      "uncertain_rate": 0.0
+    },
+    "hemg_aiart": {
+      "count": 500,
+      "recall": 0.95,
+      "uncertain_rate": 0.004
+    },
+    "magicbrush": {
+      "count": 600,
+      "recall": 0.9933,
+      "uncertain_rate": 0.0017
+    }
+  },
+  "calibration": {
+    "temperature": 1.1261,
+    "ece_before": 0.0346,
+    "ece_after": 0.0298
+  },
+  "uncertainty": {
+    "tau_conf": 0.55,
+    "tau_margin": 0.14,
+    "uncertain_rate": 0.0276,
+    "confident_accuracy": 0.8943,
+    "confident_balanced_accuracy": 0.8908,
+    "uncertain_error_rate": 0.5467
+  },
+  "mean_modality_weights": {
+    "primary": 0.6134,
+    "dinov2": 0.1057,
+    "forensic": 0.2809
+  }
+}

@@ -1,0 +1,23 @@
+# Large model checkpoints (hosted in GitHub Release v1.0 & auto-downloaded on first run)
+*.pt
+*.pth
+*.keras
+*.onnx
+
+# HuggingFace cache (auto-downloaded on first run)
+ai_model/hf_cache/
+
+# Raw dataset images (hosted in GitHub Release v1.0 as deepguard_evaluation_dataset.zip)
+datasets/advanced_detection/images/
+datasets/advanced_detection/features/
+
+# Runtime uploads
+uploads/*
+!uploads/.gitkeep
+
+# Python cache & junk
+__pycache__/
+*.py[cod]
+*.zip
+.DS_Store
+Thumbs.db
